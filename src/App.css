@@ -1,0 +1,60 @@
+#root {
+  min-height: 100vh;
+}
+
+main {
+  min-height: 100vh;
+  display: grid;
+  place-content: center;
+  padding: 24px;
+  background:
+    radial-gradient(circle at 20% 15%, rgba(111, 146, 255, 0.24), transparent 26rem),
+    linear-gradient(135deg, #eef3ff 0%, #f9fbff 100%);
+  text-align: center;
+}
+
+main h1,
+main p {
+  margin: 0;
+}
+
+main h1 {
+  width: fit-content;
+  max-width: 680px;
+  margin-inline: auto;
+  padding: 28px 34px 18px;
+  border: 1px solid rgba(70, 96, 184, 0.12);
+  border-bottom: 0;
+  border-radius: 24px 24px 0 0;
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: 0 20px 50px rgba(58, 82, 150, 0.14);
+  color: #26365f;
+  font-size: clamp(2rem, 7vw, 4.25rem);
+  line-height: 1;
+  letter-spacing: -0.05em;
+  backdrop-filter: blur(12px);
+}
+
+main p {
+  max-width: 680px;
+  padding: 18px 34px 30px;
+  border: 1px solid rgba(70, 96, 184, 0.12);
+  border-top: 0;
+  border-radius: 0 0 24px 24px;
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: 0 20px 50px rgba(58, 82, 150, 0.14);
+  color: #68748f;
+  font-size: clamp(1rem, 2vw, 1.125rem);
+  backdrop-filter: blur(12px);
+}
+
+@media (max-width: 480px) {
+  main {
+    padding: 16px;
+  }
+
+  main h1,
+  main p {
+    padding-inline: 20px;
+  }
+}
